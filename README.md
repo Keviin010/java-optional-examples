@@ -69,3 +69,5 @@ No se recomienda usar Optional en:
 Kevin Royo  
 
 
+
+Ejemplos de uso de Optional en Java.
